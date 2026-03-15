@@ -1,0 +1,33 @@
+Ahmed Esam
+Full-Stack Developer
+
+Portfolio CV placeholder
+
+Summary
+I build clean web applications with a focus on readable code, strong UX, API structure, and maintainable delivery.
+
+Core skills
+- JavaScript
+- Angular
+- Node.js
+- Express
+- MongoDB
+- REST APIs
+- JWT and RBAC
+- Bootstrap
+- Accessibility
+- Performance optimization
+
+Project highlights
+- Online Bookstore
+- Support Knowledge Base
+- Realtime Team Chat
+- Analytics Admin Panel
+- Task Flow API
+- AI Content Planner
+
+GitHub
+https://github.com/ahmedesamhasan
+
+Note
+Replace this placeholder CV with your final resume file before deployment.

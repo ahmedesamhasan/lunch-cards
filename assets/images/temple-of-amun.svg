@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" role="img" aria-label="Temple of Amun">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#7c2d12"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.72" cy="0.18" r="0.28">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#fde68a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <rect width="400" height="600" fill="url(#sun)"/>
+  <path d="M0 395 C95 360, 145 420, 230 385 C300 355, 340 365, 400 335 L400 600 L0 600 Z" fill="rgba(255,255,255,0.08)"/>
+  <path d="M0 430 C120 400, 205 445, 310 415 C350 402, 380 392, 400 386 L400 600 L0 600 Z" fill="rgba(255,255,255,0.12)"/>
+  <path d="M 120 280 L 200 110 L 280 280 Z" fill="rgba(255,255,255,0.18)"/>
+  <text x="28" y="60" fill="rgba(255,255,255,0.92)" font-size="24" font-family="Arial, Helvetica, sans-serif" font-weight="700">Temple of Amun</text>
+</svg>
