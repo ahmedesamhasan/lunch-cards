@@ -1,514 +1,543 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Personal portfolio website with hero, about, experience timeline, services, skills, featured projects, testimonials, contact section, theme toggle, and downloadable CV."
-    />
-    <title>Ahmed Esam | Full-Stack Developer Portfolio</title>
-    <link rel="stylesheet" href="/style.css" />
-    <script type="module" src="/js/app.js"></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#mainContent">Skip to main content</a>
 
-    <header class="site-header">
-      <div class="site-shell nav-shell">
-        <a class="brand-link" href="#home" aria-label="Go to portfolio home">
-          <span class="brand-mark">AE</span>
-          <span class="brand-text">
-            <strong>Ahmed Esam</strong>
-            <span>Full-Stack Developer</span>
-          </span>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Personal portfolio website with hero, about, experience timeline, services, skills, featured projects, testimonials, contact section, theme toggle, and downloadable CV." />
+  <title>Ahmed Esam | Full-Stack Developer Portfolio</title>
+
+  <link rel="stylesheet" href="./style.css" />
+  <script type="module" src="./js/app.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="site-shell nav-shell">
+      <a class="brand-link" href="#home" aria-label="Go to portfolio home">
+        <span class="brand-mark">AE</span>
+
+        <span class="brand-text">
+          <strong>Ahmed Esam</strong>
+          <span>Full-Stack Developer</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav"
+        aria-label="Open navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#services">Services</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-cta" href="./assets/files/ahmed-esam-cv.txt" download>
+          Download CV
         </a>
 
-        <button
-          class="nav-toggle"
-          id="navToggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="siteNav"
-          aria-label="Open navigation menu"
-        >
-          <span></span>
-          <span></span>
-          <span></span>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false"
+          aria-label="Switch color theme">
+          <span class="theme-toggle__label">Theme</span>
+          <span class="theme-toggle__value" id="themeToggleValue">Dark</span>
         </button>
+      </div>
+    </div>
+  </header>
 
-        <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
-          <a href="#home">Home</a>
-          <a href="#about">About</a>
-          <a href="#experience">Experience</a>
-          <a href="#services">Services</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#testimonials">Testimonials</a>
-          <a href="#contact">Contact</a>
-        </nav>
+  <main class="page-shell" id="mainContent">
+    <section class="hero-section" id="home">
+      <div class="site-shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Available for product-focused work</p>
 
-        <div class="nav-actions">
-          <a class="nav-cta" href="/assets/files/ahmed-esam-cv.txt" download>Download CV</a>
+          <h1>I build clean web products that are fast, usable, and easy to scale.</h1>
 
-          <button
-            class="theme-toggle"
-            id="themeToggle"
-            type="button"
-            aria-pressed="false"
-            aria-label="Switch color theme"
-          >
-            <span class="theme-toggle__label">Theme</span>
-            <span class="theme-toggle__value" id="themeToggleValue">Dark</span>
-          </button>
+          <p class="page-intro">
+            I am a software engineer focused on practical full-stack products,
+            clean API design, readable frontend architecture, and polished user
+            experience. I like shipping systems that are simple to maintain and
+            useful for real users.
+          </p>
+
+          <div class="hero-actions">
+            <a class="primary-button" href="#projects">View Projects</a>
+
+            <a class="secondary-button secondary-button--link" href="./assets/files/ahmed-esam-cv.txt" download>
+              Download CV
+            </a>
+          </div>
+
+          <ul class="hero-metrics" aria-label="Quick portfolio highlights">
+            <li>
+              <strong>Full Stack</strong>
+              <span>Frontend to backend delivery</span>
+            </li>
+
+            <li>
+              <strong>Readable Code</strong>
+              <span>Clean structure and maintainable files</span>
+            </li>
+
+            <li>
+              <strong>Product Mindset</strong>
+              <span>Performance, UX, and business value</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-card">
+          <img class="hero-illustration" src="./assets/images/profile-illustration.svg"
+            alt="Developer desk illustration for Ahmed Esam portfolio" />
+
+          <div class="hero-card__content">
+            <p class="hero-card__label">Current focus</p>
+
+            <h2>Shipping portfolio-ready and production-ready web apps</h2>
+
+            <p>
+              JavaScript, Angular, Node.js, Express, MongoDB, APIs, dashboards,
+              admin tools, and reusable frontend components.
+            </p>
+          </div>
         </div>
       </div>
-    </header>
+    </section>
 
-    <main class="page-shell" id="mainContent">
-      <section class="hero-section" id="home">
-        <div class="site-shell hero-grid">
-          <div class="hero-copy">
-            <p class="eyebrow">Available for product-focused work</p>
-            <h1>I build clean web products that are fast, usable, and easy to scale.</h1>
-            <p class="page-intro">
-              I am a software engineer focused on practical full-stack products, clean API design,
-              readable frontend architecture, and polished user experience. I like shipping systems
-              that are simple to maintain and useful for real users.
-            </p>
+    <section class="content-section" id="about">
+      <div class="site-shell section-grid section-grid--about">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2 class="section-title">I care about clarity, speed, and maintainability.</h2>
 
-            <div class="hero-actions">
-              <a class="primary-button" href="#projects">View Projects</a>
-              <a class="secondary-button secondary-button--link" href="/assets/files/ahmed-esam-cv.txt" download>
-                Download CV
-              </a>
-            </div>
+          <p class="section-text">
+            My goal is to turn ideas into stable products with clean structure.
+            I prefer human code, small focused files, clear names, and interfaces
+            that stay easy to use.
+          </p>
 
-            <ul class="hero-metrics" aria-label="Quick portfolio highlights">
-              <li>
-                <strong>Full Stack</strong>
-                <span>Frontend to backend delivery</span>
-              </li>
-              <li>
-                <strong>Readable Code</strong>
-                <span>Clean structure and maintainable files</span>
-              </li>
-              <li>
-                <strong>Product Mindset</strong>
-                <span>Performance, UX, and business value</span>
-              </li>
-            </ul>
-          </div>
-
-          <div class="hero-card">
-            <img
-              class="hero-illustration"
-              src="/assets/images/profile-illustration.svg"
-              alt="Developer desk illustration for Ahmed Esam portfolio"
-            />
-
-            <div class="hero-card__content">
-              <p class="hero-card__label">Current focus</p>
-              <h2>Shipping portfolio-ready and production-ready web apps</h2>
-              <p>
-                JavaScript, Angular, Node.js, Express, MongoDB, APIs, dashboards, admin tools,
-                and reusable frontend components.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="content-section" id="about">
-        <div class="site-shell section-grid section-grid--about">
-          <div>
-            <p class="eyebrow">About</p>
-            <h2 class="section-title">I care about clarity, speed, and maintainability.</h2>
-            <p class="section-text">
-              My goal is to turn ideas into stable products with clean structure. I prefer human
-              code, small focused files, clear names, and interfaces that stay easy to use.
-            </p>
-            <p class="section-text">
-              I work across frontend and backend, with strong attention to API flow, state
-              management, accessibility, performance, and delivery discipline.
-            </p>
-          </div>
-
-          <div class="info-card-grid">
-            <article class="info-card">
-              <p class="info-card__label">What I build</p>
-              <h3>Dashboards, internal tools, e-commerce, and API-driven products</h3>
-            </article>
-
-            <article class="info-card">
-              <p class="info-card__label">How I work</p>
-              <h3>Readable structure, practical UX, and strong engineering basics</h3>
-            </article>
-
-            <article class="info-card">
-              <p class="info-card__label">What I value</p>
-              <h3>Clean delivery, real business impact, and simple long-term maintenance</h3>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="content-section" id="experience">
-        <div class="site-shell">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">Experience</p>
-              <h2 class="section-title">A simple timeline of how I approach product work</h2>
-            </div>
-            <p class="section-text section-text--narrow">
-              This is a portfolio-style experience timeline focused on what I deliver, how I work,
-              and the kind of engineering outcomes I care about.
-            </p>
-          </div>
-
-          <div class="timeline-list" aria-label="Experience timeline">
-            <article class="timeline-card">
-              <div class="timeline-card__meta">
-                <span class="timeline-period">Now</span>
-                <span class="timeline-dot" aria-hidden="true"></span>
-              </div>
-              <div class="timeline-card__content">
-                <p class="timeline-role">Full-Stack Product Engineer</p>
-                <h3>Building practical web apps with clean frontend and stable backend flow</h3>
-                <p>
-                  I focus on product-shaped projects like dashboards, e-commerce flows, internal
-                  tools, and API-driven applications with readable code and clear UX.
-                </p>
-              </div>
-            </article>
-
-            <article class="timeline-card">
-              <div class="timeline-card__meta">
-                <span class="timeline-period">Delivery focus</span>
-                <span class="timeline-dot" aria-hidden="true"></span>
-              </div>
-              <div class="timeline-card__content">
-                <p class="timeline-role">Architecture and implementation</p>
-                <h3>Turning ideas into structured pages, APIs, admin panels, and user workflows</h3>
-                <p>
-                  My work usually starts with layout clarity and data flow, then moves into API
-                  design, validation, auth flows, reusable components, and performance-minded UI.
-                </p>
-              </div>
-            </article>
-
-            <article class="timeline-card">
-              <div class="timeline-card__meta">
-                <span class="timeline-period">Engineering style</span>
-                <span class="timeline-dot" aria-hidden="true"></span>
-              </div>
-              <div class="timeline-card__content">
-                <p class="timeline-role">Maintainable delivery</p>
-                <h3>Keeping code simple enough to ship now and extend later</h3>
-                <p>
-                  I prefer small focused files, clear naming, accessible UI, practical search and
-                  filtering, and production habits that make the project easier to support later.
-                </p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="content-section" id="services">
-        <div class="site-shell">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">Services</p>
-              <h2 class="section-title">What I can help build</h2>
-            </div>
-            <p class="section-text section-text--narrow">
-              These service blocks make the portfolio feel more complete and help visitors understand
-              where I can add value quickly.
-            </p>
-          </div>
-
-          <div class="services-grid">
-            <article class="service-card">
-              <p class="service-card__label">Frontend systems</p>
-              <h3>Responsive pages, dashboards, and reusable UI sections</h3>
-              <p>
-                Clean layout structure, accessible interactions, search and filters, view states,
-                and components that stay easy to extend.
-              </p>
-            </article>
-
-            <article class="service-card">
-              <p class="service-card__label">Backend APIs</p>
-              <h3>REST APIs with auth, validation, and clean business flow</h3>
-              <p>
-                Node.js and Express services with readable routing, predictable responses, and
-                practical patterns for real product features.
-              </p>
-            </article>
-
-            <article class="service-card">
-              <p class="service-card__label">Product delivery</p>
-              <h3>From idea to polished demo with performance and maintainability in mind</h3>
-              <p>
-                I care about the whole product shape, not only isolated code. That includes UX,
-                clean architecture, deployment readiness, and easier long-term updates.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="content-section" id="skills">
-        <div class="site-shell">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">Skills</p>
-              <h2 class="section-title">Core tools and working areas</h2>
-            </div>
-            <p class="section-text section-text--narrow">
-              I focus on practical stacks that help me ship complete products, from UI structure to
-              API workflows and deployment-ready architecture.
-            </p>
-          </div>
-
-          <div class="skills-grid">
-            <article class="skill-card">
-              <p class="skill-card__label">Frontend</p>
-              <ul class="tag-list">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>Bootstrap</li>
-                <li>Angular</li>
-                <li>Responsive UI</li>
-              </ul>
-            </article>
-
-            <article class="skill-card">
-              <p class="skill-card__label">Backend</p>
-              <ul class="tag-list">
-                <li>Node.js</li>
-                <li>Express</li>
-                <li>REST API</li>
-                <li>JWT Auth</li>
-                <li>RBAC</li>
-                <li>Validation</li>
-              </ul>
-            </article>
-
-            <article class="skill-card">
-              <p class="skill-card__label">Database and infra</p>
-              <ul class="tag-list">
-                <li>MongoDB</li>
-                <li>Mongoose</li>
-                <li>Redis</li>
-                <li>Sessions</li>
-                <li>Caching</li>
-                <li>Logging</li>
-              </ul>
-            </article>
-
-            <article class="skill-card">
-              <p class="skill-card__label">Workflow</p>
-              <ul class="tag-list">
-                <li>GitHub</li>
-                <li>Swagger</li>
-                <li>Postman</li>
-                <li>Accessibility</li>
-                <li>Performance</li>
-                <li>Maintainability</li>
-              </ul>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="content-section" id="projects">
-        <div class="site-shell section-heading">
-          <div>
-            <p class="eyebrow">Projects</p>
-            <h2 class="section-title">Selected work</h2>
-          </div>
-          <p class="section-text section-text--narrow">
-            This section keeps the reusable expanding gallery, now placed inside a complete personal
-            portfolio layout with search, filters, view modes, URL state, and quick links.
+          <p class="section-text">
+            I work across frontend and backend, with strong attention to API flow,
+            state management, accessibility, performance, and delivery discipline.
           </p>
         </div>
 
-        <div class="site-shell">
-          <section class="gallery-card" aria-labelledby="galleryTitle">
-            <div class="gallery-toolbar" aria-label="Portfolio section information">
-              <div>
-                <p class="toolbar-label" id="galleryTitle">Selected project</p>
-                <p class="toolbar-hint">
-                  Use mouse, touch, Enter, Space, or arrow keys to move between projects.
-                </p>
-              </div>
+        <div class="info-card-grid">
+          <article class="info-card">
+            <p class="info-card__label">What I build</p>
+            <h3>Dashboards, internal tools, e-commerce, and API-driven products</h3>
+          </article>
 
-              <div class="gallery-toolbar__meta">
-                <div class="gallery-status" aria-live="polite">
-                  <span class="status-label">Project</span>
-                  <strong id="activeCardName">Loading...</strong>
-                </div>
+          <article class="info-card">
+            <p class="info-card__label">How I work</p>
+            <h3>Readable structure, practical UX, and strong engineering basics</h3>
+          </article>
 
-                <div class="gallery-status" aria-live="polite">
-                  <span class="status-label">Results</span>
-                  <strong id="resultsCount">0 of 0 projects</strong>
-                </div>
-              </div>
-            </div>
-
-            <div class="gallery-controls" aria-label="Portfolio controls">
-              <div class="controls-grid">
-                <div class="controls-row controls-row--top">
-                  <label class="search-field" for="cardsSearch">
-                    <span class="filters-label">Search projects</span>
-                    <input
-                      id="cardsSearch"
-                      class="search-input"
-                      type="search"
-                      placeholder="Search by title, category, stack, or description"
-                      autocomplete="off"
-                    />
-                  </label>
-
-                  <div class="view-switcher" role="toolbar" aria-label="View mode switcher">
-                    <span class="filters-label">View mode</span>
-                    <div class="view-switcher__buttons">
-                      <button class="view-chip is-active" type="button" data-view-mode="expand" aria-pressed="true">Expand</button>
-                      <button class="view-chip" type="button" data-view-mode="stack" aria-pressed="false">Grid</button>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="controls-row controls-row--bottom">
-                  <div class="filters-block">
-                    <span class="filters-label">Filter by category</span>
-                    <div class="filter-list" id="filterList" role="toolbar" aria-label="Project category filters"></div>
-                  </div>
-
-                  <div class="actions-block">
-                    <span class="filters-label">Actions</span>
-                    <button id="resetControls" class="secondary-button" type="button" disabled>Reset filters</button>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <p class="gallery-feedback" id="galleryFeedback" aria-live="polite">Loading projects...</p>
-
-            <section
-              class="expanding-cards"
-              id="expandingCards"
-              aria-label="Featured portfolio projects"
-              data-view="expand"
-            ></section>
-          </section>
-        </div>
-      </section>
-
-      <section class="content-section" id="testimonials">
-        <div class="site-shell">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">Testimonials</p>
-              <h2 class="section-title">Portfolio-style feedback highlights</h2>
-            </div>
-            <p class="section-text section-text--narrow">
-              These testimonials are presentation-ready content blocks you can later replace with
-              real client, teammate, or reviewer feedback.
-            </p>
-          </div>
-
-          <div class="testimonials-grid">
-            <article class="testimonial-card">
-              <p class="testimonial-quote">
-                Ahmed keeps the interface clean and the implementation practical. The result feels
-                polished without becoming over-engineered.
-              </p>
-              <div class="testimonial-author">
-                <strong>Product Review Sample</strong>
-                <span>UI clarity and maintainability</span>
-              </div>
-            </article>
-
-            <article class="testimonial-card">
-              <p class="testimonial-quote">
-                He focuses on readable code and real delivery. It is easy to understand the file
-                structure, the API flow, and the purpose of each section.
-              </p>
-              <div class="testimonial-author">
-                <strong>Engineering Review Sample</strong>
-                <span>Code quality and structure</span>
-              </div>
-            </article>
-
-            <article class="testimonial-card">
-              <p class="testimonial-quote">
-                The project feels ready for presentation and easy to keep extending. Search, theme,
-                filters, and reusable sections all fit together naturally.
-              </p>
-              <div class="testimonial-author">
-                <strong>Portfolio Demo Sample</strong>
-                <span>Reusable product thinking</span>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="content-section" id="contact">
-        <div class="site-shell contact-grid">
-          <div>
-            <p class="eyebrow">Contact</p>
-            <h2 class="section-title">Let’s build something useful.</h2>
-            <p class="section-text section-text--narrow">
-              This section is structured for real deployment. Keep GitHub live, add your preferred email and LinkedIn, and the portfolio will already feel launch-ready.
-            </p>
-          </div>
-
-          <div class="contact-card">
-            <a class="contact-row" href="#contact">
-              <span class="contact-row__label">Email setup</span>
-              <strong>Add your preferred email before deploy</strong>
-            </a>
-
-            <a class="contact-row" href="https://github.com/ahmedesamhasan" target="_blank" rel="noreferrer">
-              <span class="contact-row__label">GitHub</span>
-              <strong>github.com/ahmedesamhasan</strong>
-            </a>
-
-            <a class="contact-row" href="/assets/files/ahmed-esam-cv.txt" download>
-              <span class="contact-row__label">Resume</span>
-              <strong>Download Ahmed Esam CV</strong>
-            </a>
-
-            <div class="contact-actions">
-              <a class="primary-button" href="https://github.com/ahmedesamhasan" target="_blank" rel="noreferrer">View GitHub</a>
-              <a class="secondary-button secondary-button--link" href="/assets/files/ahmed-esam-cv.txt" download>
-                Download CV
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="site-shell footer-shell">
-        <div>
-          <p>Ahmed Esam Portfolio</p>
-          <p>Built with reusable components, local assets, and clean JavaScript modules.</p>
-        </div>
-
-        <div class="footer-links" aria-label="Footer quick links">
-          <a href="https://github.com/ahmedesamhasan" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
-          <a href="/assets/files/ahmed-esam-cv.txt" download>CV</a>
+          <article class="info-card">
+            <p class="info-card__label">What I value</p>
+            <h3>Clean delivery, real business impact, and simple long-term maintenance</h3>
+          </article>
         </div>
       </div>
-    </footer>
-  </body>
+    </section>
+
+    <section class="content-section" id="experience">
+      <div class="site-shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Experience</p>
+            <h2 class="section-title">A simple timeline of how I approach product work</h2>
+          </div>
+
+          <p class="section-text section-text--narrow">
+            This is a portfolio-style experience timeline focused on what I deliver,
+            how I work, and the kind of engineering outcomes I care about.
+          </p>
+        </div>
+
+        <div class="timeline-list" aria-label="Experience timeline">
+          <article class="timeline-card">
+            <div class="timeline-card__meta">
+              <span class="timeline-period">Now</span>
+              <span class="timeline-dot" aria-hidden="true"></span>
+            </div>
+
+            <div class="timeline-card__content">
+              <p class="timeline-role">Full-Stack Product Engineer</p>
+              <h3>Building practical web apps with clean frontend and stable backend flow</h3>
+
+              <p>
+                I focus on product-shaped projects like dashboards, e-commerce flows,
+                internal tools, and API-driven applications with readable code and clear UX.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-card">
+            <div class="timeline-card__meta">
+              <span class="timeline-period">Delivery focus</span>
+              <span class="timeline-dot" aria-hidden="true"></span>
+            </div>
+
+            <div class="timeline-card__content">
+              <p class="timeline-role">Architecture and implementation</p>
+              <h3>Turning ideas into structured pages, APIs, admin panels, and user workflows</h3>
+
+              <p>
+                My work usually starts with layout clarity and data flow, then moves into
+                API design, validation, auth flows, reusable components, and performance-minded UI.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-card">
+            <div class="timeline-card__meta">
+              <span class="timeline-period">Engineering style</span>
+              <span class="timeline-dot" aria-hidden="true"></span>
+            </div>
+
+            <div class="timeline-card__content">
+              <p class="timeline-role">Maintainable delivery</p>
+              <h3>Keeping code simple enough to ship now and extend later</h3>
+
+              <p>
+                I prefer small focused files, clear naming, accessible UI, practical search
+                and filtering, and production habits that make the project easier to support later.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="services">
+      <div class="site-shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Services</p>
+            <h2 class="section-title">What I can help build</h2>
+          </div>
+
+          <p class="section-text section-text--narrow">
+            These service blocks make the portfolio feel more complete and help visitors
+            understand where I can add value quickly.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <p class="service-card__label">Frontend systems</p>
+            <h3>Responsive pages, dashboards, and reusable UI sections</h3>
+
+            <p>
+              Clean layout structure, accessible interactions, search and filters,
+              view states, and components that stay easy to extend.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <p class="service-card__label">Backend APIs</p>
+            <h3>REST APIs with auth, validation, and clean business flow</h3>
+
+            <p>
+              Node.js and Express services with readable routing, predictable responses,
+              and practical patterns for real product features.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <p class="service-card__label">Product delivery</p>
+            <h3>From idea to polished demo with performance and maintainability in mind</h3>
+
+            <p>
+              I care about the whole product shape, not only isolated code. That includes UX,
+              clean architecture, deployment readiness, and easier long-term updates.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="skills">
+      <div class="site-shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Skills</p>
+            <h2 class="section-title">Core tools and working areas</h2>
+          </div>
+
+          <p class="section-text section-text--narrow">
+            I focus on practical stacks that help me ship complete products, from UI structure
+            to API workflows and deployment-ready architecture.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <p class="skill-card__label">Frontend</p>
+            <ul class="tag-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Bootstrap</li>
+              <li>Angular</li>
+              <li>Responsive UI</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <p class="skill-card__label">Backend</p>
+            <ul class="tag-list">
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>REST API</li>
+              <li>JWT Auth</li>
+              <li>RBAC</li>
+              <li>Validation</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <p class="skill-card__label">Database and infra</p>
+            <ul class="tag-list">
+              <li>MongoDB</li>
+              <li>Mongoose</li>
+              <li>Redis</li>
+              <li>Sessions</li>
+              <li>Caching</li>
+              <li>Logging</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <p class="skill-card__label">Workflow</p>
+            <ul class="tag-list">
+              <li>GitHub</li>
+              <li>Swagger</li>
+              <li>Postman</li>
+              <li>Accessibility</li>
+              <li>Performance</li>
+              <li>Maintainability</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="projects">
+      <div class="site-shell section-heading">
+        <div>
+          <p class="eyebrow">Projects</p>
+          <h2 class="section-title">Selected work</h2>
+        </div>
+
+        <p class="section-text section-text--narrow">
+          This section keeps the reusable expanding gallery, now placed inside a complete
+          personal portfolio layout with search, filters, view modes, URL state, and quick links.
+        </p>
+      </div>
+
+      <div class="site-shell">
+        <section class="gallery-card" aria-labelledby="galleryTitle">
+          <div class="gallery-toolbar" aria-label="Portfolio section information">
+            <div>
+              <p class="toolbar-label" id="galleryTitle">Selected project</p>
+              <p class="toolbar-hint">
+                Use mouse, touch, Enter, Space, or arrow keys to move between projects.
+              </p>
+            </div>
+
+            <div class="gallery-toolbar__meta">
+              <div class="gallery-status" aria-live="polite">
+                <span class="status-label">Project</span>
+                <strong id="activeCardName">Loading...</strong>
+              </div>
+
+              <div class="gallery-status" aria-live="polite">
+                <span class="status-label">Results</span>
+                <strong id="resultsCount">0 of 0 projects</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-controls" aria-label="Portfolio controls">
+            <div class="controls-grid">
+              <div class="controls-row controls-row--top">
+                <label class="search-field" for="cardsSearch">
+                  <span class="filters-label">Search projects</span>
+
+                  <input id="cardsSearch" class="search-input" type="search"
+                    placeholder="Search by title, category, stack, or description" autocomplete="off" />
+                </label>
+
+                <div class="view-switcher" role="toolbar" aria-label="View mode switcher">
+                  <span class="filters-label">View mode</span>
+
+                  <div class="view-switcher__buttons">
+                    <button class="view-chip is-active" type="button" data-view-mode="expand" aria-pressed="true">
+                      Expand
+                    </button>
+
+                    <button class="view-chip" type="button" data-view-mode="stack" aria-pressed="false">
+                      Grid
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="controls-row controls-row--bottom">
+                <div class="filters-block">
+                  <span class="filters-label">Filter by category</span>
+
+                  <div class="filter-list" id="filterList" role="toolbar" aria-label="Project category filters"></div>
+                </div>
+
+                <div class="actions-block">
+                  <span class="filters-label">Actions</span>
+                  <button id="resetControls" class="secondary-button" type="button" disabled>
+                    Reset filters
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="gallery-feedback" id="galleryFeedback" aria-live="polite">
+            Loading projects...
+          </p>
+
+          <section class="expanding-cards" id="expandingCards" aria-label="Featured portfolio projects"
+            data-view="expand"></section>
+        </section>
+      </div>
+    </section>
+
+    <section class="content-section" id="testimonials">
+      <div class="site-shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Testimonials</p>
+            <h2 class="section-title">Portfolio-style feedback highlights</h2>
+          </div>
+
+          <p class="section-text section-text--narrow">
+            These testimonials are presentation-ready content blocks you can later replace
+            with real client, teammate, or reviewer feedback.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <p class="testimonial-quote">
+              Ahmed keeps the interface clean and the implementation practical.
+              The result feels polished without becoming over-engineered.
+            </p>
+
+            <div class="testimonial-author">
+              <strong>Product Review Sample</strong>
+              <span>UI clarity and maintainability</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="testimonial-quote">
+              He focuses on readable code and real delivery. It is easy to understand the
+              file structure, the API flow, and the purpose of each section.
+            </p>
+
+            <div class="testimonial-author">
+              <strong>Engineering Review Sample</strong>
+              <span>Code quality and structure</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="testimonial-quote">
+              The project feels ready for presentation and easy to keep extending.
+              Search, theme, filters, and reusable sections all fit together naturally.
+            </p>
+
+            <div class="testimonial-author">
+              <strong>Portfolio Demo Sample</strong>
+              <span>Reusable product thinking</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="contact">
+      <div class="site-shell contact-grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title">Let’s build something useful.</h2>
+
+          <p class="section-text section-text--narrow">
+            This section is structured for real deployment. Keep GitHub live, add your preferred
+            email and LinkedIn, and the portfolio will already feel launch-ready.
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <a class="contact-row" href="#contact">
+            <span class="contact-row__label">Email setup</span>
+            <strong>Add your preferred email before deploy</strong>
+          </a>
+
+          <a class="contact-row" href="https://github.com/ahmedesamhasan" target="_blank" rel="noreferrer">
+            <span class="contact-row__label">GitHub</span>
+            <strong>github.com/ahmedesamhasan</strong>
+          </a>
+
+          <a class="contact-row" href="./assets/files/ahmed-esam-cv.txt" download>
+            <span class="contact-row__label">Resume</span>
+            <strong>Download Ahmed Esam CV</strong>
+          </a>
+
+          <div class="contact-actions">
+            <a class="primary-button" href="https://github.com/ahmedesamhasan" target="_blank" rel="noreferrer">
+              View GitHub
+            </a>
+
+            <a class="secondary-button secondary-button--link" href="./assets/files/ahmed-esam-cv.txt" download>
+              Download CV
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-shell footer-shell">
+      <div>
+        <p>Ahmed Esam Portfolio</p>
+        <p>Built with reusable components, local assets, and clean JavaScript modules.</p>
+      </div>
+
+      <div class="footer-links" aria-label="Footer quick links">
+        <a href="https://github.com/ahmedesamhasan" target="_blank" rel="noreferrer">
+          GitHub
+        </a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="./assets/files/ahmed-esam-cv.txt" download>CV</a>
+      </div>
+    </div>
+  </footer>
+</body>
+
 </html>
